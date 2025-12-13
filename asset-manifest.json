@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/TESS--WEBSITE/static/css/main.a15ef803.css",
+    "main.js": "/TESS--WEBSITE/static/js/main.dbe96b8a.js",
+    "static/media/solar.jpg": "/TESS--WEBSITE/static/media/solar.dc1e1d31d8b240cedb61.jpg",
+    "static/media/waterdrilling.jpg": "/TESS--WEBSITE/static/media/waterdrilling.b574807143179760c000.jpg",
+    "static/media/aboutus.jpg": "/TESS--WEBSITE/static/media/aboutus.f77b10c30f557204741f.jpg",
+    "static/media/tenk.jpg": "/TESS--WEBSITE/static/media/tenk.827f7816690df4b28cd4.jpg",
+    "static/media/generator.jpg": "/TESS--WEBSITE/static/media/generator.28b7b388b0e89ea88d95.jpg",
+    "static/media/logo.jpg": "/TESS--WEBSITE/static/media/logo.3036ecb2b541e94b2993.jpg",
+    "index.html": "/TESS--WEBSITE/index.html",
+    "main.a15ef803.css.map": "/TESS--WEBSITE/static/css/main.a15ef803.css.map",
+    "main.dbe96b8a.js.map": "/TESS--WEBSITE/static/js/main.dbe96b8a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a15ef803.css",
+    "static/js/main.dbe96b8a.js"
+  ]
+}
