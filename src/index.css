@@ -1,0 +1,25 @@
+/* 1. Tailwind base styles (resets and base typography) */
+@tailwind base;
+
+/* 2. Tailwind component classes (pre-built components like forms, buttons, etc.) */
+@tailwind components;
+
+/* 3. Tailwind utility classes (all the utility classes for margin, padding, colors, etc.) */
+@tailwind utilities;
+
+/* 4. Optional: Custom global styles */
+body {
+  @apply bg-gray-50 text-gray-800 font-sans;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-800;
+}
+
+button {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition;
+}
+
+input, textarea {
+  @apply border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
